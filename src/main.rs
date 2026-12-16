@@ -21,7 +21,7 @@ fn decode_bencoded_value(
 
         Ok(serde_json::Value::Number(
             number_string
-                .parse::<usize>()
+                .parse::<isize>()
                 .expect("fail to parse")
                 .into(),
         ))
