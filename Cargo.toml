@@ -4,6 +4,14 @@ version = "0.1.0"
 authors = ["Hunter, Christerpher <djhunter67@hunter-homelab.com>"]
 edition = "2024"
 
+[lib]
+name = "deluge_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "deluge_rs"
+path = "src/main.rs"
+
 [dependencies]
 anyhow = "1.0.68"                                                  # error handling
 bytes = "1.3.0"                                                    # helps wrap responses from reqwest
